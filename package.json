@@ -1,0 +1,42 @@
+{
+  "name": "my-nuxt-app",
+  "private": true,
+  "version": "1.0.1",
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "ota:prepare": "npm run generate",
+    "ota:package": "node ./scripts/ota-package.mjs",
+    "ota:upload": "node ./scripts/ota-upload.mjs",
+    "ota:deploy": "npm run ota:prepare && npm run ota:package && npm run ota:upload",
+    "dev": "nuxt dev",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.1.0",
+    "@capacitor/cli": "^8.1.0",
+    "@capacitor/core": "^8.1.0",
+    "@capacitor/ios": "^8.1.0",
+    "@iconify-json/lucide": "^1.2.90",
+    "@iconify-json/simple-icons": "^1.2.70",
+    "@nuxt/ui": "^4.4.0",
+    "nuxt": "^4.3.1",
+    "tailwindcss": "^4.1.18"
+    ,
+    "@capgo/capacitor-updater": "^8.43.7"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.15.1",
+    "eslint": "^10.0.0",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.2.4",
+    "@aws-sdk/client-s3": "^3.500.0",
+    "fast-glob": "^3.2.12",
+    "mime-types": "^2.1.35",
+    "archiver": "^5.4.0"},
+  "packageManager": "pnpm@10.29.3"
+}
